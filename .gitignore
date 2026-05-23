@@ -1,0 +1,32 @@
+# Environnements virtuels
+miniforge3/
+posture_env/
+env/
+venv/
+
+# Fichiers système
+.cache/
+.config/
+.local/
+.sqlite_history
+.bash_history
+.Xauthority
+.xsession-errors
+*.old
+
+# Fichiers temporaires
+*.pyc
+__pycache__/
+*.log
+
+# Bases de données (optionnel, selon ton choix)
+# posture_logs.db
+
+# Images de test (lourdes)
+images_test/
+
+# Installateurs
+*.sh
+
+# Dossiers vides
+0/
